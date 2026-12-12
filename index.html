@@ -4,43 +4,38 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>Narcotic Bay – Crime-RPG in Pixelgrafik</title>
-<meta name="description" content="Fünf Jahre Haft für ein Geschäft, das nicht deins war. Jetzt bist du zurück in Blackwater Bay. Ein Crime-RPG in Pixelgrafik von 740 Publishing – bald auf Steam.">
+<meta name="description" content="Five years inside for somebody else’s deal. Back in Blackwater Bay. A crime RPG in pixel art by 740 Publishing – coming soon to Steam.">
 <meta property="og:title" content="Narcotic Bay">
-<meta property="og:description" content="Ein Crime-RPG in Pixelgrafik. Bald auf Steam.">
-<meta property="og:image" content="img/og.jpg">
+<meta property="og:description" content="A crime RPG in pixel art. Coming soon to Steam.">
+<meta property="og:image" content="https://narcoticbay.com/img/og.jpg">
 <meta property="og:type" content="website">
 <meta name="theme-color" content="#140a24">
 <link rel="icon" href="img/favicon.png">
 <style>
-:root{
-  --bg:#0d0718; --bg2:#160c28; --card:#1d1033; --line:#3a2260;
-  --pink:#ff3d8b; --cyan:#3de0ff; --gold:#ffc94a; --text:#ece6f7; --muted:#a798c4;
-}
+:root{--bg:#0d0718;--bg2:#160c28;--card:#1d1033;--line:#3a2260;--pink:#ff3d8b;--cyan:#3de0ff;--gold:#ffc94a;--text:#ece6f7;--muted:#a798c4}
 *{box-sizing:border-box;margin:0;padding:0}
 html{scroll-behavior:smooth}
 body{background:var(--bg);color:var(--text);font:17px/1.6 system-ui,-apple-system,"Segoe UI",Roboto,sans-serif;-webkit-font-smoothing:antialiased}
 img{max-width:100%;height:auto;display:block}
 a{color:var(--cyan)}
-.wrap{max-width:1140px;margin:0 auto;padding:0 22px}
-
-/* Top bar */
-.top{position:fixed;inset:0 0 auto 0;z-index:20;background:rgba(13,7,24,.78);backdrop-filter:blur(10px);border-bottom:1px solid rgba(255,255,255,.06)}
-.top .wrap{display:flex;align-items:center;justify-content:space-between;height:60px}
-.top nav{display:flex;gap:22px;align-items:center}
-.top nav a{color:var(--muted);text-decoration:none;font-size:15px}
+.wrap{max-width:1180px;margin:0 auto;padding:0 22px}
+.top{position:fixed;inset:0 0 auto 0;z-index:20;background:rgba(13,7,24,.82);backdrop-filter:blur(10px);border-bottom:1px solid rgba(255,255,255,.06)}
+.top .wrap{display:flex;align-items:center;justify-content:space-between;height:60px;gap:16px}
+.top nav{display:flex;gap:20px;align-items:center}
+.top nav a{color:var(--muted);text-decoration:none;font-size:15px;white-space:nowrap}
 .top nav a:hover{color:var(--text)}
-.brand{font-weight:800;letter-spacing:.08em;color:var(--text);text-decoration:none;font-size:15px}
+.brand{font-weight:800;letter-spacing:.08em;color:var(--text);text-decoration:none;font-size:15px;white-space:nowrap}
 .brand span{color:var(--pink)}
-.lang{background:none;border:1px solid var(--line);color:var(--text);border-radius:6px;padding:4px 10px;cursor:pointer;font-size:13px}
-.lang b{color:var(--pink)}
-
-/* Hero */
+.langs{display:flex;border:1px solid var(--line);border-radius:7px;overflow:hidden}
+.langs button{background:none;border:0;color:var(--muted);padding:5px 8px;cursor:pointer;font:600 12px system-ui,sans-serif;letter-spacing:.04em}
+.langs button+button{border-left:1px solid var(--line)}
+.langs button.on{background:var(--pink);color:#fff}
 .hero{position:relative;min-height:92vh;display:flex;align-items:flex-end;padding:120px 0 70px;overflow:hidden}
 .hero .bg{position:absolute;inset:0;background:url(img/hero.webp) center top/cover no-repeat}
 .hero .bg::after{content:"";position:absolute;inset:0;background:linear-gradient(180deg,rgba(13,7,24,.15) 0%,rgba(13,7,24,.35) 45%,var(--bg) 96%)}
 .hero .wrap{position:relative;width:100%}
 .hero .logo{width:min(720px,92%);filter:drop-shadow(0 6px 30px rgba(255,61,139,.45))}
-.tagline{font-size:clamp(18px,2.4vw,23px);max-width:720px;margin:22px 0 30px;color:#f3eefc;text-shadow:0 2px 12px #000}
+.tagline{font-size:clamp(18px,2.4vw,23px);max-width:740px;margin:22px 0 30px;color:#f3eefc;text-shadow:0 2px 12px #000}
 .btns{display:flex;flex-wrap:wrap;gap:14px;align-items:center}
 .btn{display:inline-flex;align-items:center;gap:10px;padding:14px 24px;border-radius:10px;font-weight:700;text-decoration:none;font-size:16px;border:0;cursor:pointer}
 .btn.steam{background:linear-gradient(135deg,#1b2838,#2a475e);color:#fff;border:1px solid #66c0f4;box-shadow:0 0 24px rgba(102,192,244,.25)}
@@ -49,204 +44,211 @@ a{color:var(--cyan)}
 .btn.ghost:hover{border-color:var(--pink)}
 .soon{display:inline-block;margin-left:4px;font-size:12px;background:var(--pink);color:#fff;padding:2px 8px;border-radius:20px;font-weight:700}
 .platforms{margin-top:18px;color:var(--muted);font-size:14px}
-
-/* Sections */
 section{padding:90px 0}
+.alt{background:var(--bg2);border-top:1px solid var(--line);border-bottom:1px solid var(--line)}
 h2{font-size:clamp(28px,4vw,40px);line-height:1.15;margin-bottom:18px;letter-spacing:-.01em}
 h2 em{font-style:normal;color:var(--pink)}
-.lead{font-size:19px;color:#d8cfea;max-width:760px}
-.story{background:var(--bg2);border-top:1px solid var(--line);border-bottom:1px solid var(--line)}
+.lead{font-size:19px;color:#d8cfea;max-width:800px}
+.lead p+p{margin-top:16px}
+.video{margin-top:34px;border-radius:14px;overflow:hidden;border:1px solid var(--line);box-shadow:0 30px 80px rgba(0,0,0,.6),0 0 40px rgba(255,61,139,.12);background:#000}
+.video video{display:block;width:100%;height:auto;aspect-ratio:16/9}
 .story-grid{display:grid;grid-template-columns:1fr 300px;gap:50px;align-items:center}
-.story p+p{margin-top:16px}
-.story .cover{border-radius:12px;box-shadow:0 20px 60px rgba(0,0,0,.6),0 0 0 1px var(--line)}
-
-.features{display:grid;grid-template-columns:repeat(auto-fit,minmax(310px,1fr));gap:22px;margin-top:40px}
+.zoom{display:block;border:0;padding:0;background:none;cursor:zoom-in;width:100%;overflow:hidden;position:relative}
+.zoom img{width:100%;transition:transform .35s}
+.zoom:hover img{transform:scale(1.04)}
+.zoom::after{content:"⤢";position:absolute;right:10px;top:8px;font-size:18px;color:#fff;background:rgba(13,7,24,.6);border-radius:6px;padding:0 7px;opacity:0;transition:opacity .2s}
+.zoom:hover::after{opacity:1}
+.cover-btn{border-radius:12px;box-shadow:0 20px 60px rgba(0,0,0,.6),0 0 0 1px var(--line)}
+.features{display:grid;grid-template-columns:repeat(auto-fit,minmax(320px,1fr));gap:22px;margin-top:40px}
 .feat{background:var(--card);border:1px solid var(--line);border-radius:14px;overflow:hidden;display:flex;flex-direction:column}
-.feat img{width:100%;aspect-ratio:16/9;object-fit:cover}
+.feat .zoom img,.shot .zoom img{aspect-ratio:16/9;object-fit:cover}
 .feat div{padding:20px 22px 24px}
 .feat h3{font-size:20px;margin-bottom:8px;color:var(--gold)}
 .feat p{color:#cfc5e3;font-size:16px}
-
 .facts{display:grid;grid-template-columns:repeat(auto-fit,minmax(170px,1fr));gap:16px;margin-top:40px}
 .fact{background:var(--card);border:1px solid var(--line);border-radius:12px;padding:20px;text-align:center}
 .fact b{display:block;font-size:34px;color:var(--cyan);line-height:1.1}
 .fact span{color:var(--muted);font-size:14px}
-
-.gallery{display:grid;grid-template-columns:repeat(auto-fill,minmax(260px,1fr));gap:12px;margin-top:36px}
-.gallery button{border:0;padding:0;background:none;cursor:zoom-in;border-radius:10px;overflow:hidden;border:1px solid var(--line)}
-.gallery img{width:100%;aspect-ratio:16/9;object-fit:cover;transition:transform .3s}
-.gallery button:hover img{transform:scale(1.04)}
-.lightbox{position:fixed;inset:0;background:rgba(5,2,10,.94);display:none;align-items:center;justify-content:center;z-index:50;padding:20px;cursor:zoom-out}
-.lightbox.open{display:flex}
-.lightbox img{max-height:92vh;border-radius:8px}
-
+.steps{display:grid;grid-template-columns:repeat(auto-fit,minmax(330px,1fr));gap:18px;margin-top:38px;counter-reset:s}
+.step{background:var(--card);border:1px solid var(--line);border-radius:14px;padding:22px 22px 22px 70px;position:relative}
+.step::before{counter-increment:s;content:counter(s);position:absolute;left:20px;top:20px;width:34px;height:34px;border-radius:50%;background:linear-gradient(135deg,var(--pink),#8b3dff);color:#fff;font-weight:800;display:grid;place-items:center}
+.step h3{font-size:19px;color:var(--gold);margin-bottom:6px}
+.step p{color:#cfc5e3;font-size:16px}
+.uigrid{display:grid;grid-template-columns:repeat(3,1fr);gap:18px;margin-top:34px}
+.shot{background:var(--card);border:1px solid var(--line);border-radius:12px;overflow:hidden}
+.shot figcaption{padding:10px 14px 12px;color:var(--muted);font-size:14px}
+.uigrid .zoom img{aspect-ratio:auto;object-fit:contain;background:#120a20}
+.wide{margin-top:18px}
+.gallery{display:grid;grid-template-columns:repeat(auto-fill,minmax(270px,1fr));gap:12px;margin-top:30px}
+.gallery .shot figcaption{padding:8px 12px 10px;font-size:13px;letter-spacing:.03em;text-transform:uppercase;color:#cdbfe6}
 .cta{text-align:center;background:radial-gradient(ellipse at center,rgba(255,61,139,.18),transparent 70%)}
 .cta .btns{justify-content:center;margin-top:28px}
 .note{color:var(--muted);font-size:14px;margin-top:22px}
-
 footer{border-top:1px solid var(--line);padding:36px 0;color:var(--muted);font-size:14px}
 footer .wrap{display:flex;flex-wrap:wrap;gap:16px 30px;justify-content:space-between;align-items:center}
 footer a{color:var(--muted)}
 footer nav{display:flex;gap:18px}
-
-[data-lang="en"] .de{display:none}
-[data-lang="de"] .en{display:none}
-
-@media (max-width:820px){
-  .top nav a.hide-m{display:none}
-  .story-grid{grid-template-columns:1fr}
-  .story .cover{max-width:240px}
-  .hero{min-height:80vh}
-  section{padding:64px 0}
-}
+.lightbox{position:fixed;inset:0;background:rgba(5,2,10,.95);display:none;align-items:center;justify-content:center;z-index:50;padding:56px 70px}
+.lightbox.open{display:flex}
+.lightbox figure{max-width:100%;max-height:100%;display:flex;flex-direction:column;align-items:center}
+.lightbox img{max-height:calc(100vh - 150px);max-width:100%;border-radius:8px;image-rendering:auto}
+.lightbox figcaption{color:#d8cfea;margin-top:12px;font-size:15px;text-align:center}
+.lb-btn{position:absolute;background:rgba(255,255,255,.08);border:1px solid var(--line);color:#fff;border-radius:50%;width:48px;height:48px;font-size:22px;cursor:pointer;display:grid;place-items:center}
+.lb-btn:hover{background:var(--pink)}
+.lb-close{top:16px;right:16px}.lb-prev{left:14px;top:50%;transform:translateY(-50%)}.lb-next{right:14px;top:50%;transform:translateY(-50%)}
+.lb-count{position:absolute;top:26px;left:24px;color:var(--muted);font-size:14px}
+@media (max-width:980px){.top nav a.n{display:none}.uigrid{grid-template-columns:1fr}}
+@media (max-width:820px){.story-grid{grid-template-columns:1fr}.cover-btn{max-width:240px}.hero{min-height:80vh}section{padding:64px 0}.lightbox{padding:60px 8px}.lb-prev,.lb-next{top:auto;bottom:14px;transform:none}}
+@media (max-width:420px){.brand{font-size:13px}.langs button{padding:5px 6px}}
 </style>
 </head>
-<body data-lang="de">
+<body>
 
 <header class="top">
   <div class="wrap">
     <a class="brand" href="#">NARCOTIC <span>BAY</span></a>
     <nav>
-      <a class="hide-m" href="#story"><span class="de">Story</span><span class="en">Story</span></a>
-      <a class="hide-m" href="#features"><span class="de">Features</span><span class="en">Features</span></a>
-      <a class="hide-m" href="#screens"><span class="de">Bilder</span><span class="en">Screenshots</span></a>
-      <button class="lang" id="langBtn" type="button" aria-label="Sprache wechseln / switch language"><b>DE</b> / EN</button>
+      <a class="n" href="#trailer" data-i18n="nav_trailer">Trailer</a>
+      <a class="n" href="#story" data-i18n="nav_story">Story</a>
+      <a class="n" href="#features" data-i18n="nav_features">Features</a>
+      <a class="n" href="#crafting" data-i18n="nav_craft">Crafting</a>
+      <a class="n" href="#world" data-i18n="nav_world">Stadtteile</a>
+      <div class="langs" id="langs" role="group" aria-label="Language"></div>
     </nav>
   </div>
 </header>
 
 <main>
 <section class="hero">
-  <div class="bg" role="img" aria-label="Figuren aus Narcotic Bay vor der Skyline von Blackwater Bay"></div>
+  <div class="bg" role="img" aria-label="Narcotic Bay"></div>
   <div class="wrap">
     <h1><img class="logo" src="img/logo.webp" alt="Narcotic Bay" width="1280" height="198"></h1>
-    <p class="tagline de">Fünf Jahre Haft für ein Geschäft, das nicht deins war. Jetzt bist du zurück in Blackwater Bay – mit billiger Wohnung, offener Miete und einer Rechnung, die noch jemand begleichen muss.</p>
-    <p class="tagline en">Five years inside for somebody else’s deal. Now you’re back in Blackwater Bay – with a cheap apartment, rent to pay and a score someone still has to settle.</p>
+    <p class="tagline" data-i18n="tagline"></p>
     <div class="btns">
-      <!-- STEAM-LINK: href hier eintragen, sobald die Shopseite steht, und aria-disabled entfernen -->
-      <a class="btn steam" id="steamBtn" aria-disabled="true">
+      <!-- STEAM-LINK: href hier und unten eintragen, sobald die Shopseite steht, und aria-disabled entfernen -->
+      <a class="btn steam" aria-disabled="true">
         <svg width="22" height="22" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M12 2a10 10 0 0 0-9.96 9.1l5.36 2.22a2.8 2.8 0 0 1 1.6-.5h.15l2.4-3.47v-.05a3.79 3.79 0 1 1 3.79 3.79h-.09l-3.41 2.44v.13a2.84 2.84 0 0 1-5.63.55L2.4 14.7A10 10 0 1 0 12 2Zm-4.6 15.2-1.23-.51a2.13 2.13 0 1 0 1.17-2.9l1.27.53a1.57 1.57 0 1 1-1.2 2.9Zm9.38-7.77a2.53 2.53 0 1 0-2.53 2.53 2.53 2.53 0 0 0 2.53-2.53Zm-4.43 0a1.9 1.9 0 1 1 1.9 1.9 1.9 1.9 0 0 1-1.9-1.9Z"/></svg>
-        <span class="de">Auf Steam auf die Wunschliste</span><span class="en">Wishlist on Steam</span>
-        <span class="soon"><span class="de">bald</span><span class="en">soon</span></span>
+        <span data-i18n="btn_wishlist"></span> <span class="soon" data-i18n="soon"></span>
       </a>
-      <a class="btn ghost" href="#features"><span class="de">Mehr erfahren</span><span class="en">Learn more</span></a>
+      <a class="btn ghost" href="#trailer">▶ <span data-i18n="btn_more"></span></a>
     </div>
-    <p class="platforms"><span class="de">Für Windows und Linux · Deutsch, Englisch, Französisch, Italienisch, Spanisch</span><span class="en">For Windows and Linux · English, German, French, Italian, Spanish</span></p>
+    <p class="platforms" data-i18n="platforms"></p>
   </div>
 </section>
 
-<section class="story" id="story">
+<section id="trailer" class="alt">
+  <div class="wrap">
+    <h2 data-i18n="trailer_h"></h2>
+    <p class="lead" data-i18n="trailer_p"></p>
+    <div class="video">
+      <video controls preload="metadata" playsinline poster="img/trailer_poster.jpg">
+        <source src="video/trailer.mp4" type="video/mp4">
+      </video>
+    </div>
+  </div>
+</section>
+
+<section id="story">
   <div class="wrap story-grid">
     <div>
-      <h2 class="de">Es war nicht <em>dein</em> Geschäft.</h2>
-      <h2 class="en">It wasn’t <em>your</em> deal.</h2>
-      <div class="de lead">
-        <p>Vor fünf Jahren ging unten am Hafen ein Geschäft schief. Es war nicht deins. Gesessen hast du trotzdem.</p>
-        <p>Jetzt geht das Tor auf, und nur Marc wartet. Er hat dir eine Wohnung besorgt. Mrs. Hendricks will die erste Miete, und du hast ein paar Dollar in der Tasche.</p>
-        <p>Fang klein an, bau dir ein Imperium auf – und finde heraus, wer dich verraten hat.</p>
-      </div>
-      <div class="en lead">
-        <p>Five years ago, down at the docks, a deal went wrong. It wasn’t yours. You did the time anyway.</p>
-        <p>Now the gate opens and only Marc is waiting. He’s found you an apartment. Mrs. Hendricks wants the first rent, and all you have is a few dollars.</p>
-        <p>Start small, build an empire – and find out who set you up.</p>
-      </div>
+      <h2 data-i18n="story_h"></h2>
+      <div class="lead" data-i18n="story_p"></div>
     </div>
-    <img class="cover" src="img/cover.webp" alt="Narcotic Bay Cover" width="600" height="900" loading="lazy">
+    <button class="zoom cover-btn" type="button"><img src="img/cover.webp" alt="Narcotic Bay" width="600" height="900" loading="lazy"></button>
   </div>
 </section>
 
-<section id="features">
+<section id="features" class="alt">
   <div class="wrap">
-    <h2 class="de">Deine Stadt. <em>Deine Regeln.</em></h2>
-    <h2 class="en">Your city. <em>Your rules.</em></h2>
+    <h2 data-i18n="feat_h"></h2>
     <div class="features">
-      <article class="feat">
-        <img src="img/01_linden_grove.webp" alt="" loading="lazy" width="1600" height="900">
-        <div>
-          <h3 class="de">Fang klein an</h3><h3 class="en">Start small</h3>
-          <p class="de">Pfandflaschen, Blumen ausliefern, alte Uhren aus dem Müll. Dann das erste Zuchtzelt – später Labore, eine Falschgelddruckerei und ein Gewächshaus. Je mehr du verkaufst, desto genauer schaut die Polizei hin.</p>
-          <p class="en">Collect bottles, deliver flowers, dig old watches out of the trash. Then the first grow tent – later labs, a print shop for fake money and a greenhouse. The more you sell, the closer the police look.</p>
-        </div>
-      </article>
-      <article class="feat">
-        <img src="img/11_black_market.webp" alt="" loading="lazy" width="1600" height="900">
-        <div>
-          <h3 class="de">Handle auf dem Schwarzmarkt</h3><h3 class="en">Trade on the black market</h3>
-          <p class="de">Zigaretten ohne Steuermarke, Lederjacken ohne Papiere, Rohdiamanten: billig kaufen, am anderen Ende der Stadt teuer verkaufen. Die Preise ändern sich jeden Tag.</p>
-          <p class="en">Untaxed cigarettes, leather jackets with no papers, rough diamonds: buy cheap, sell high across town. Prices move every day.</p>
-        </div>
-      </article>
-      <article class="feat">
-        <img src="img/04_the_anchor.webp" alt="" loading="lazy" width="1600" height="900">
-        <div>
-          <h3 class="de">Mach es zu deinem</h3><h3 class="en">Make it yours</h3>
-          <p class="de">Dachwohnung in Old Town, Container am Hafen, Pfahlhaus im Sumpf, Penthouse im Bay Crown Tower: Zehn Immobilien warten – dazu Clubs und ein Anteil am Hotel.</p>
-          <p class="en">Attic apartment in Old Town, a container at the port, a stilt house in the marsh, the penthouse in Bay Crown Tower: ten properties – plus clubs and a hotel share.</p>
-        </div>
-      </article>
-      <article class="feat">
-        <img src="img/10_quay_rats.webp" alt="" loading="lazy" width="1600" height="900">
-        <div>
-          <h3 class="de">Die Stadt merkt sich alles</h3><h3 class="en">The city remembers</h3>
-          <p class="de">Harbor Syndicate, Chain Dogs und Ibex MC haben jeweils ihre eigene Meinung von dir. Hilfst du den einen, kostet es dich bei den anderen.</p>
-          <p class="en">The Harbor Syndicate, the Chain Dogs and the Ibex MC each have their own opinion of you. Help one and it can cost you with another.</p>
-        </div>
-      </article>
-      <article class="feat">
-        <img src="img/05_night_drive.webp" alt="" loading="lazy" width="1600" height="900">
-        <div>
-          <h3 class="de">Setz dich ans Steuer</h3><h3 class="en">Get behind the wheel</h3>
-          <p class="de">18 Fahrzeuge vom Roller bis zum Supersportwagen. Und irgendwann fährst du den Seniorenkreis im Linienbus ans Meer.</p>
-          <p class="en">18 vehicles from a scooter to a supercar. And sooner or later you’ll drive the seniors’ club to the seaside in a city bus.</p>
-        </div>
-      </article>
-      <article class="feat">
-        <img src="img/07_downtown_rain.webp" alt="" loading="lazy" width="1600" height="900">
-        <div>
-          <h3 class="de">Tag, Nacht und Regen</h3><h3 class="en">Day, night and rain</h3>
-          <p class="de">16 Stadtteile von Linden Grove bis Blackwater Marsh – jeder mit eigenen Leuten, eigenen Geschäften und eigenen Gefahren.</p>
-          <p class="en">16 districts from Linden Grove to Blackwater Marsh – each with its own people, business and dangers.</p>
-        </div>
-      </article>
+      <article class="feat"><button class="zoom" type="button"><img src="img/01_linden_grove.webp" alt="Linden Grove" loading="lazy" width="1600" height="900"></button><div><h3 data-i18n="f1_h"></h3><p data-i18n="f1_p"></p></div></article>
+      <article class="feat"><button class="zoom" type="button"><img src="img/11_black_market.webp" alt="Black Market" loading="lazy" width="1600" height="900"></button><div><h3 data-i18n="f2_h"></h3><p data-i18n="f2_p"></p></div></article>
+      <article class="feat"><button class="zoom" type="button"><img src="img/04_the_anchor.webp" alt="The Anchor" loading="lazy" width="1600" height="900"></button><div><h3 data-i18n="f3_h"></h3><p data-i18n="f3_p"></p></div></article>
+      <article class="feat"><button class="zoom" type="button"><img src="img/10_quay_rats.webp" alt="Quay Rats" loading="lazy" width="1600" height="900"></button><div><h3 data-i18n="f4_h"></h3><p data-i18n="f4_p"></p></div></article>
+      <article class="feat"><button class="zoom" type="button"><img src="img/05_night_drive.webp" alt="Night drive" loading="lazy" width="1600" height="900"></button><div><h3 data-i18n="f5_h"></h3><p data-i18n="f5_p"></p></div></article>
+      <article class="feat"><button class="zoom" type="button"><img src="img/07_downtown_rain.webp" alt="Downtown, rain" loading="lazy" width="1600" height="900"></button><div><h3 data-i18n="f6_h"></h3><p data-i18n="f6_p"></p></div></article>
     </div>
-
     <div class="facts">
-      <div class="fact"><b>5</b><span class="de">Kapitel · 3 Enden</span><span class="en">chapters · 3 endings</span></div>
-      <div class="fact"><b>53</b><span class="de">Nebenquests</span><span class="en">side quests</span></div>
-      <div class="fact"><b>16</b><span class="de">Stadtteile</span><span class="en">districts</span></div>
-      <div class="fact"><b>50</b><span class="de">Level · 5 Skill-Bereiche</span><span class="en">levels · 5 skill branches</span></div>
-      <div class="fact"><b>18</b><span class="de">Fahrzeuge</span><span class="en">vehicles</span></div>
+      <div class="fact"><b>5</b><span data-i18n="fact1"></span></div>
+      <div class="fact"><b>53</b><span data-i18n="fact2"></span></div>
+      <div class="fact"><b>16</b><span data-i18n="fact3"></span></div>
+      <div class="fact"><b>50</b><span data-i18n="fact4"></span></div>
+      <div class="fact"><b>18</b><span data-i18n="fact5"></span></div>
     </div>
   </div>
 </section>
 
-<section id="screens" style="background:var(--bg2);border-top:1px solid var(--line)">
+<section id="crafting">
   <div class="wrap">
-    <h2 class="de">Willkommen in <em>Blackwater Bay</em></h2>
-    <h2 class="en">Welcome to <em>Blackwater Bay</em></h2>
-    <div class="gallery" id="gallery">
-      <button type="button"><img src="img/06_club_lumen.webp" alt="Club Lumen" loading="lazy" width="1600" height="900"></button>
-      <button type="button"><img src="img/02_bus.webp" alt="Linienbus" loading="lazy" width="1600" height="900"></button>
-      <button type="button"><img src="img/08_car_dealer.webp" alt="Autohändler" loading="lazy" width="1600" height="900"></button>
-      <button type="button"><img src="img/12_club_vesper.webp" alt="Club Vesper" loading="lazy" width="1600" height="900"></button>
-      <button type="button"><img src="img/01_linden_grove.webp" alt="Linden Grove" loading="lazy" width="1600" height="900"></button>
-      <button type="button"><img src="img/07_downtown_rain.webp" alt="Downtown im Regen" loading="lazy" width="1600" height="900"></button>
+    <h2 data-i18n="craft_h"></h2>
+    <p class="lead" data-i18n="craft_lead"></p>
+    <div class="steps">
+      <div class="step"><h3 data-i18n="c1_h"></h3><p data-i18n="c1_p"></p></div>
+      <div class="step"><h3 data-i18n="c2_h"></h3><p data-i18n="c2_p"></p></div>
+      <div class="step"><h3 data-i18n="c3_h"></h3><p data-i18n="c3_p"></p></div>
+      <div class="step"><h3 data-i18n="c4_h"></h3><p data-i18n="c4_p"></p></div>
+      <div class="step"><h3 data-i18n="c5_h"></h3><p data-i18n="c5_p"></p></div>
+      <div class="step"><h3 data-i18n="c6_h"></h3><p data-i18n="c6_p"></p></div>
+    </div>
+    <div class="uigrid">
+      <figure class="shot"><button class="zoom" type="button"><img src="img/ui_craft.webp" alt="" data-cap="cap_craft" loading="lazy" width="800" height="830"></button><figcaption data-i18n="cap_craft"></figcaption></figure>
+      <figure class="shot"><button class="zoom" type="button"><img src="img/ui_ledger.webp" alt="" data-cap="cap_ledger" loading="lazy" width="800" height="790"></button><figcaption data-i18n="cap_ledger"></figcaption></figure>
+      <figure class="shot"><button class="zoom" type="button"><img src="img/ui_skills.webp" alt="" data-cap="cap_skills" loading="lazy" width="800" height="750"></button><figcaption data-i18n="cap_skills"></figcaption></figure>
+    </div>
+    <div class="uigrid" style="grid-template-columns:1fr 1fr">
+      <figure class="shot"><button class="zoom" type="button"><img src="img/03_greenhouse.webp" alt="" data-cap="cap_green" loading="lazy" width="1600" height="900"></button><figcaption data-i18n="cap_green"></figcaption></figure>
+      <figure class="shot"><button class="zoom" type="button"><img src="img/new_markthalle.webp" alt="" data-cap="cap_hall" loading="lazy" width="1600" height="900"></button><figcaption data-i18n="cap_hall"></figcaption></figure>
     </div>
   </div>
 </section>
 
-<section class="cta">
+<section id="world" class="alt">
   <div class="wrap">
-    <h2 class="de">Bald auf <em>Steam</em></h2>
-    <h2 class="en">Coming soon to <em>Steam</em></h2>
-    <p class="lead de" style="margin:0 auto">Setz Narcotic Bay auf deine Wunschliste, dann sagt dir Steam Bescheid, sobald das Spiel erscheint.</p>
-    <p class="lead en" style="margin:0 auto">Add Narcotic Bay to your wishlist and Steam will let you know the moment it launches.</p>
+    <h2 data-i18n="world_h"></h2>
+    <p class="lead" data-i18n="world_lead"></p>
+    <figure class="shot wide"><button class="zoom" type="button"><img src="img/ui_worldmap.webp" alt="" data-cap="cap_map" loading="lazy" width="1540" height="810"></button><figcaption data-i18n="cap_map"></figcaption></figure>
+    <div class="gallery">
+      <figure class="shot"><button class="zoom" type="button"><img src="img/new_altstadt.webp" alt="Old Town" loading="lazy" width="1600" height="900"></button><figcaption>Old Town</figcaption></figure>
+      <figure class="shot"><button class="zoom" type="button"><img src="img/new_neon2.webp" alt="Neon District" loading="lazy" width="1600" height="900"></button><figcaption>Neon District</figcaption></figure>
+      <figure class="shot"><button class="zoom" type="button"><img src="img/new_downtown.webp" alt="Downtown" loading="lazy" width="1600" height="900"></button><figcaption>Downtown</figcaption></figure>
+      <figure class="shot"><button class="zoom" type="button"><img src="img/new_eisenwerk.webp" alt="Ironworks" loading="lazy" width="1600" height="900"></button><figcaption>Ironworks</figcaption></figure>
+      <figure class="shot"><button class="zoom" type="button"><img src="img/new_eastgate.webp" alt="Eastgate" loading="lazy" width="1600" height="900"></button><figcaption>Eastgate</figcaption></figure>
+      <figure class="shot"><button class="zoom" type="button"><img src="img/new_terminal.webp" alt="Port Terminal" loading="lazy" width="1600" height="900"></button><figcaption>Port Terminal</figcaption></figure>
+      <figure class="shot"><button class="zoom" type="button"><img src="img/new_campus.webp" alt="Campus" loading="lazy" width="1600" height="900"></button><figcaption>Campus</figcaption></figure>
+      <figure class="shot"><button class="zoom" type="button"><img src="img/new_sumpf.webp" alt="Blackwater Marsh" loading="lazy" width="1600" height="900"></button><figcaption>Blackwater Marsh</figcaption></figure>
+      <figure class="shot"><button class="zoom" type="button"><img src="img/new_graufels.webp" alt="Greyrock Pass" loading="lazy" width="1600" height="900"></button><figcaption>Greyrock Pass</figcaption></figure>
+      <figure class="shot"><button class="zoom" type="button"><img src="img/02_bus.webp" alt="Linden Grove" loading="lazy" width="1600" height="900"></button><figcaption>Linden Grove</figcaption></figure>
+      <figure class="shot"><button class="zoom" type="button"><img src="img/08_car_dealer.webp" alt="Grant Motors" loading="lazy" width="1600" height="900"></button><figcaption>Grant Motors</figcaption></figure>
+      <figure class="shot"><button class="zoom" type="button"><img src="img/new_feldplantage.webp" alt="Millbrook Field" loading="lazy" width="1600" height="900"></button><figcaption>Millbrook Field Plantation</figcaption></figure>
+    </div>
+  </div>
+</section>
+
+<section id="homes">
+  <div class="wrap">
+    <h2 data-i18n="homes_h"></h2>
+    <p class="lead" data-i18n="homes_lead"></p>
+    <div class="gallery">
+      <figure class="shot"><button class="zoom" type="button"><img src="img/06_club_lumen.webp" alt="Club Lumen" loading="lazy" width="1600" height="900"></button><figcaption>Club Lumen</figcaption></figure>
+      <figure class="shot"><button class="zoom" type="button"><img src="img/12_club_vesper.webp" alt="Club Vesper" loading="lazy" width="1600" height="900"></button><figcaption>Club Vesper</figcaption></figure>
+      <figure class="shot"><button class="zoom" type="button"><img src="img/new_nachtclub.webp" alt="Club Lumen" loading="lazy" width="1600" height="900"></button><figcaption>Club Lumen – Lounge</figcaption></figure>
+      <figure class="shot"><button class="zoom" type="button"><img src="img/new_penthouse.webp" alt="Bay Crown Tower" loading="lazy" width="1600" height="900"></button><figcaption>Penthouse · Bay Crown Tower</figcaption></figure>
+      <figure class="shot"><button class="zoom" type="button"><img src="img/new_pfahlhaus.webp" alt="Stilt house" loading="lazy" width="1600" height="900"></button><figcaption>Blackwater Marsh · Stilt House</figcaption></figure>
+      <figure class="shot"><button class="zoom" type="button"><img src="img/04_the_anchor.webp" alt="The Anchor" loading="lazy" width="1600" height="900"></button><figcaption>The Anchor</figcaption></figure>
+    </div>
+  </div>
+</section>
+
+<section class="cta alt">
+  <div class="wrap">
+    <h2 data-i18n="cta_h"></h2>
+    <p class="lead" style="margin:0 auto" data-i18n="cta_p"></p>
     <div class="btns">
-      <a class="btn steam" aria-disabled="true"><span class="de">Steam-Seite folgt in Kürze</span><span class="en">Steam page coming soon</span></a>
+      <a class="btn steam" aria-disabled="true"><span data-i18n="cta_btn"></span></a>
       <a class="btn ghost" href="https://www.instagram.com/740_publishing/" target="_blank" rel="noopener">Instagram @740_publishing</a>
     </div>
-    <p class="note de">Blackwater Bay, seine Bewohner und alle Marken im Spiel sind erfunden.</p>
-    <p class="note en">Blackwater Bay, its people and its brands are fictional.</p>
+    <p class="note" data-i18n="fiction"></p>
   </div>
 </section>
 </main>
@@ -255,33 +257,53 @@ footer nav{display:flex;gap:18px}
   <div class="wrap">
     <div>© 2026 740 Publishing · Narcotic Bay</div>
     <nav>
-      <a href="impressum.html">Impressum</a>
-      <a href="datenschutz.html"><span class="de">Datenschutz</span><span class="en">Privacy</span></a>
+      <a href="impressum.html" data-i18n="imprint">Impressum</a>
+      <a href="datenschutz.html" data-i18n="privacy">Datenschutz</a>
     </nav>
   </div>
 </footer>
 
-<div class="lightbox" id="lightbox"><img alt=""></div>
+<div class="lightbox" id="lightbox" role="dialog" aria-modal="true">
+  <span class="lb-count" id="lbCount"></span>
+  <button class="lb-btn lb-close" id="lbClose" type="button">✕</button>
+  <button class="lb-btn lb-prev" id="lbPrev" type="button">‹</button>
+  <figure><img id="lbImg" alt=""><figcaption id="lbCap"></figcaption></figure>
+  <button class="lb-btn lb-next" id="lbNext" type="button">›</button>
+</div>
 
+<script src="i18n.js"></script>
 <script>
 (function(){
-  var body=document.body, btn=document.getElementById('langBtn');
+  var D=window.NB_I18N, ORDER=['de','en','es','fr','it'], cur='de';
+  var box=document.getElementById('langs');
+  ORDER.forEach(function(l){var b=document.createElement('button');b.type='button';b.textContent=l.toUpperCase();b.title=D[l]._name;b.dataset.l=l;b.onclick=function(){set(l)};box.appendChild(b);});
   function set(l){
-    body.dataset.lang=l; document.documentElement.lang=l;
-    btn.innerHTML = l==='de' ? '<b>DE</b> / EN' : 'DE / <b>EN</b>';
+    if(!D[l]) l='en'; cur=l;
+    document.documentElement.lang=l; document.title=D[l].title;
+    document.querySelectorAll('[data-i18n]').forEach(function(el){var v=D[l][el.dataset.i18n]; if(v!=null) el.innerHTML=v;});
+    box.querySelectorAll('button').forEach(function(b){b.classList.toggle('on',b.dataset.l===l)});
     try{localStorage.setItem('nb-lang',l)}catch(e){}
   }
   var saved=null; try{saved=localStorage.getItem('nb-lang')}catch(e){}
-  set(saved || ((navigator.language||'de').toLowerCase().indexOf('de')===0 ? 'de':'en'));
-  btn.addEventListener('click',function(){set(body.dataset.lang==='de'?'en':'de')});
+  var nav=(navigator.language||'en').slice(0,2).toLowerCase();
+  set(saved && D[saved] ? saved : (D[nav] ? nav : 'en'));
 
-  var lb=document.getElementById('lightbox'), lbImg=lb.querySelector('img');
-  document.getElementById('gallery').addEventListener('click',function(e){
-    var img=e.target.closest('button') && e.target.closest('button').querySelector('img');
-    if(!img) return; lbImg.src=img.src; lbImg.alt=img.alt; lb.classList.add('open');
-  });
-  lb.addEventListener('click',function(){lb.classList.remove('open')});
-  document.addEventListener('keydown',function(e){if(e.key==='Escape')lb.classList.remove('open')});
+  // Lightbox fuer alle Bilder
+  var zooms=[].slice.call(document.querySelectorAll('.zoom'));
+  var lb=document.getElementById('lightbox'), img=document.getElementById('lbImg'), cap=document.getElementById('lbCap'), cnt=document.getElementById('lbCount'), idx=0;
+  function caption(i){var im=zooms[i].querySelector('img'); if(im.dataset.cap) return D[cur][im.dataset.cap]||''; var f=zooms[i].closest('figure'); var fc=f&&f.querySelector('figcaption'); if(fc) return fc.textContent; var a=zooms[i].closest('article'); var h=a&&a.querySelector('h3'); return h?h.textContent:(im.alt||'');}
+  function show(i){idx=(i+zooms.length)%zooms.length; var im=zooms[idx].querySelector('img'); img.src=im.currentSrc||im.src; img.alt=im.alt; cap.textContent=caption(idx); cnt.textContent=(idx+1)+' / '+zooms.length; lb.classList.add('open'); document.body.style.overflow='hidden';}
+  function hide(){lb.classList.remove('open'); document.body.style.overflow='';}
+  zooms.forEach(function(z,i){z.addEventListener('click',function(){show(i)})});
+  document.getElementById('lbClose').onclick=hide;
+  document.getElementById('lbPrev').onclick=function(e){e.stopPropagation();show(idx-1)};
+  document.getElementById('lbNext').onclick=function(e){e.stopPropagation();show(idx+1)};
+  lb.addEventListener('click',function(e){if(e.target===lb) hide();});
+  document.addEventListener('keydown',function(e){if(!lb.classList.contains('open'))return; if(e.key==='Escape')hide(); if(e.key==='ArrowLeft')show(idx-1); if(e.key==='ArrowRight')show(idx+1);});
+  var sx=null; lb.addEventListener('touchstart',function(e){sx=e.touches[0].clientX},{passive:true});
+  lb.addEventListener('touchend',function(e){if(sx==null)return; var dx=e.changedTouches[0].clientX-sx; if(Math.abs(dx)>50) show(idx+(dx<0?1:-1)); sx=null;});
+  function lbl(){document.getElementById('lbClose').title=D[cur].close;document.getElementById('lbPrev').title=D[cur].prev;document.getElementById('lbNext').title=D[cur].next;}
+  lbl(); box.addEventListener('click',lbl);
 })();
 </script>
 </body>
