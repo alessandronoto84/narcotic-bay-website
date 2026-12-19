@@ -3,13 +3,28 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>Narcotic Bay – Crime-RPG in Pixelgrafik</title>
-<meta name="description" content="Five years inside for somebody else’s deal. Back in Blackwater Bay. A crime RPG in pixel art by 740 Publishing – coming soon to Steam.">
-<meta property="og:title" content="Narcotic Bay">
-<meta property="og:description" content="A crime RPG in pixel art. Coming soon to Steam.">
+<title>Narcotic Bay – Crime-RPG in Pixelgrafik | 740 Publishing</title>
+<meta name="description" content="Narcotic Bay: Crime-RPG in Pixelgrafik von 740 Publishing. Fünf Jahre Haft für ein fremdes Geschäft – zurück in Blackwater Bay baust du dir ein Imperium auf. In Entwicklung, Steam-Veröffentlichung geplant. Ab 18.">
+<meta name="robots" content="index,follow,max-image-preview:large">
+<link rel="canonical" href="https://narcoticbay.com/">
+<meta property="og:site_name" content="Narcotic Bay">
+<meta property="og:title" content="Narcotic Bay – Crime-RPG in Pixelgrafik">
+<meta property="og:description" content="Fünf Jahre Haft für ein fremdes Geschäft. Zurück in Blackwater Bay baust du dir ein Imperium auf. In Entwicklung, Steam-Veröffentlichung geplant. Ab 18.">
 <meta property="og:image" content="https://narcoticbay.com/img/og.jpg">
+<meta property="og:image:width" content="1438">
+<meta property="og:image:height" content="810">
+<meta property="og:url" content="https://narcoticbay.com/">
 <meta property="og:type" content="website">
+<meta property="og:locale" content="de_DE">
+<meta property="og:locale:alternate" content="en_US">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:title" content="Narcotic Bay – Crime-RPG in Pixelgrafik">
+<meta name="twitter:description" content="Crime-RPG in Pixelgrafik von 740 Publishing. In Entwicklung, Steam-Veröffentlichung geplant. Ab 18.">
+<meta name="twitter:image" content="https://narcoticbay.com/img/og.jpg">
 <meta name="theme-color" content="#140a24">
+<script type="application/ld+json">
+{"@context":"https://schema.org","@type":"VideoGame","name":"Narcotic Bay","url":"https://narcoticbay.com/","image":"https://narcoticbay.com/img/og.jpg","description":"Crime-RPG in Pixelgrafik: Fünf Jahre Haft für ein fremdes Geschäft, zurück in Blackwater Bay baust du dir ein Imperium auf. In Entwicklung, Steam-Veröffentlichung geplant.","genre":["Role-playing game","Simulation"],"gamePlatform":["Windows","Linux"],"inLanguage":["de","en","fr","it","es"],"contentRating":"Ab 18 (Selbsteinschätzung des Herstellers, keine USK-Freigabe)","publisher":{"@type":"Organization","name":"740 Publishing","url":"https://740publishing.de/"},"author":{"@type":"Organization","name":"740 Publishing"}}
+</script>
 <link rel="icon" href="img/favicon.png">
 <style>
 :root{--bg:#0d0718;--bg2:#160c28;--card:#1d1033;--line:#3a2260;--pink:#ff3d8b;--cyan:#3de0ff;--gold:#ffc94a;--text:#ece6f7;--muted:#a798c4}
@@ -30,6 +45,13 @@ a{color:var(--cyan)}
 .langs button{background:none;border:0;color:var(--muted);padding:5px 8px;cursor:pointer;font:600 12px system-ui,sans-serif;letter-spacing:.04em}
 .langs button+button{border-left:1px solid var(--line)}
 .langs button.on{background:var(--pink);color:#fff}
+.status{display:flex;flex-wrap:wrap;gap:10px 14px;align-items:center;margin:0 0 18px}
+.status .badge{display:inline-block;background:rgba(255,201,74,.14);color:var(--gold);border:1px solid rgba(255,201,74,.5);padding:5px 14px;border-radius:20px;font-weight:700;font-size:14px;letter-spacing:.02em}
+.status .age{display:inline-block;background:#8c1230;color:#fff;border-radius:6px;padding:4px 10px;font-weight:800;font-size:14px}
+.agenote{max-width:760px;margin-top:16px;font-size:14px;color:#d8cfea;border-left:3px solid var(--pink);padding:2px 0 2px 12px;text-shadow:0 2px 10px #000}
+.vph{display:grid;grid-template-columns:repeat(auto-fit,minmax(260px,1fr));gap:18px;margin-top:30px}
+.vph div{aspect-ratio:16/9;border:1px dashed var(--line);border-radius:12px;background:repeating-linear-gradient(135deg,#150b27,#150b27 14px,#1a0f30 14px,#1a0f30 28px);display:grid;place-content:center;gap:6px;text-align:center;color:var(--muted);font-size:15px}
+.vph div::before{content:"▶";font-size:28px;color:var(--line)}
 .hero{position:relative;min-height:92vh;display:flex;align-items:flex-end;padding:120px 0 70px;overflow:hidden}
 .hero .bg{position:absolute;inset:0;background:url(img/hero.webp) center top/cover no-repeat}
 .hero .bg::after{content:"";position:absolute;inset:0;background:linear-gradient(180deg,rgba(13,7,24,.15) 0%,rgba(13,7,24,.35) 45%,var(--bg) 96%)}
@@ -128,6 +150,7 @@ footer nav{display:flex;gap:18px}
   <div class="bg" role="img" aria-label="Narcotic Bay"></div>
   <div class="wrap">
     <h1><img class="logo" src="img/logo.webp" alt="Narcotic Bay" width="1280" height="198"></h1>
+    <p class="status"><span class="badge" data-i18n="status"></span><span class="age">18+</span></p>
     <p class="tagline" data-i18n="tagline"></p>
     <div class="btns">
       <!-- STEAM-LINK: href hier und unten eintragen, sobald die Shopseite steht, und aria-disabled entfernen -->
@@ -138,6 +161,7 @@ footer nav{display:flex;gap:18px}
       <a class="btn ghost" href="#trailer">▶ <span data-i18n="btn_more"></span></a>
     </div>
     <p class="platforms" data-i18n="platforms"></p>
+    <p class="agenote" data-i18n="age"></p>
   </div>
 </section>
 
@@ -149,6 +173,14 @@ footer nav{display:flex;gap:18px}
       <video controls preload="metadata" playsinline poster="img/trailer_poster.jpg">
         <source src="video/trailer.mp4" type="video/mp4">
       </video>
+    </div>
+    <h2 style="margin-top:70px" data-i18n="vh"></h2>
+    <p class="lead" data-i18n="vp"></p>
+    <!-- PLATZHALTER: Videosequenzen. Sobald fertig, je ein <div> durch <div class="video"><video controls preload="metadata" playsinline poster="img/..."><source src="video/..." type="video/mp4"></video></div> ersetzen -->
+    <div class="vph" aria-hidden="true">
+      <div><span data-i18n="v1"></span></div>
+      <div><span data-i18n="v2"></span></div>
+      <div><span data-i18n="v3"></span></div>
     </div>
   </div>
 </section>
@@ -263,7 +295,7 @@ footer nav{display:flex;gap:18px}
 
 <footer>
   <div class="wrap">
-    <div>© 2026 740 Publishing · Narcotic Bay</div>
+    <div>© 2026 740 Publishing · Narcotic Bay · 18+ · <span data-i18n="stand"></span></div>
     <nav>
       <a href="impressum.html" data-i18n="imprint">Impressum</a>
       <a href="datenschutz.html" data-i18n="privacy">Datenschutz</a>

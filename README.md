@@ -9,3 +9,7 @@ Webseite zum Spiel **Narcotic Bay** von 740 Publishing. Statische Seite (HTML/CS
 - `video/trailer.mp4` – Trailer (720p, aus docs/steam/trailer_1080p30.mp4)
 
 Steam-Link nachtragen: in `index.html` nach `STEAM-LINK` suchen.
+
+Platzhalter für Videosequenzen: in `index.html` nach `PLATZHALTER: Videosequenzen` suchen.
+SEO: `robots.txt`, `sitemap.xml`, Canonical/Open Graph/JSON-LD im Kopf von `index.html`.
+Domain narcoticbay.de muss per DNS/Weiterleitung auf narcoticbay.com zeigen (CNAME hier: narcoticbay.com).

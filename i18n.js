@@ -38,6 +38,14 @@ de: {
   cta_p: "Setz Narcotic Bay auf deine Wunschliste, dann sagt dir Steam Bescheid, sobald das Spiel erscheint.",
   cta_btn: "Steam-Seite folgt in Kürze",
   fiction: "Blackwater Bay, seine Bewohner und alle Marken im Spiel sind erfunden.",
+  status: "In Entwicklung · Steam-Veröffentlichung geplant",
+  age: "<b>Ab 18 Jahren.</b> Das Spiel ist fiktiv, behandelt aber Drogenhandel, Kriminalität und Gewalt und richtet sich nur an Erwachsene.",
+  vh: "Videosequenzen <em>folgen</em>",
+  vp: "Die Zwischensequenzen aus der Geschichte werden gerade produziert und erscheinen hier, sobald sie fertig sind.",
+  v1: "Sequenz 1 · folgt",
+  v2: "Sequenz 2 · folgt",
+  v3: "Sequenz 3 · folgt",
+  stand: "Entwicklungsstand: Dezember 2026",
   privacy: "Datenschutz", imprint: "Impressum", close: "Schließen", prev: "Zurück", next: "Weiter"
 },
 en: {
@@ -78,6 +86,14 @@ en: {
   cta_p: "Add Narcotic Bay to your wishlist and Steam will let you know the moment it launches.",
   cta_btn: "Steam page coming soon",
   fiction: "Blackwater Bay, its people and its brands are fictional.",
+  status: "In development · Steam release planned",
+  age: "<b>Ages 18+.</b> The game is fictional, but it deals with drug dealing, crime and violence and is meant for adults only.",
+  vh: "Cutscenes <em>coming soon</em>",
+  vp: "The story cutscenes are being produced right now and will appear here as soon as they are ready.",
+  v1: "Cutscene 1 · coming soon",
+  v2: "Cutscene 2 · coming soon",
+  v3: "Cutscene 3 · coming soon",
+  stand: "Development status: December 2026",
   privacy: "Privacy", imprint: "Imprint", close: "Close", prev: "Previous", next: "Next"
 },
 es: {
@@ -118,6 +134,14 @@ es: {
   cta_p: "Añade Narcotic Bay a tu lista de deseos y Steam te avisará en cuanto salga.",
   cta_btn: "Página de Steam muy pronto",
   fiction: "Blackwater Bay, sus habitantes y todas las marcas del juego son ficticios.",
+  status: "En desarrollo · lanzamiento en Steam previsto",
+  age: "<b>Solo mayores de 18 años.</b> El juego es ficticio, pero trata de tráfico de drogas, delincuencia y violencia y está pensado solo para adultos.",
+  vh: "Secuencias de vídeo <em>próximamente</em>",
+  vp: "Las secuencias de la historia se están produciendo y aparecerán aquí en cuanto estén listas.",
+  v1: "Secuencia 1 · próximamente",
+  v2: "Secuencia 2 · próximamente",
+  v3: "Secuencia 3 · próximamente",
+  stand: "Estado del desarrollo: diciembre de 2026",
   privacy: "Privacidad", imprint: "Aviso legal", close: "Cerrar", prev: "Anterior", next: "Siguiente"
 },
 fr: {
@@ -158,6 +182,14 @@ fr: {
   cta_p: "Ajoute Narcotic Bay à ta liste de souhaits et Steam te préviendra dès sa sortie.",
   cta_btn: "Page Steam bientôt en ligne",
   fiction: "Blackwater Bay, ses habitants et toutes les marques du jeu sont fictifs.",
+  status: "En développement · sortie sur Steam prévue",
+  age: "<b>Réservé aux plus de 18 ans.</b> Le jeu est fictif, mais il traite de trafic de drogue, de criminalité et de violence et s’adresse uniquement aux adultes.",
+  vh: "Séquences vidéo <em>bientôt</em>",
+  vp: "Les séquences de l’histoire sont en cours de production et apparaîtront ici dès qu’elles seront prêtes.",
+  v1: "Séquence 1 · bientôt",
+  v2: "Séquence 2 · bientôt",
+  v3: "Séquence 3 · bientôt",
+  stand: "État du développement : décembre 2026",
   privacy: "Confidentialité", imprint: "Mentions légales", close: "Fermer", prev: "Précédent", next: "Suivant"
 },
 it: {
@@ -198,6 +230,14 @@ it: {
   cta_p: "Aggiungi Narcotic Bay alla lista dei desideri e Steam ti avviserà appena esce.",
   cta_btn: "Pagina Steam in arrivo",
   fiction: "Blackwater Bay, i suoi abitanti e tutti i marchi del gioco sono inventati.",
+  status: "In sviluppo · uscita su Steam prevista",
+  age: "<b>Solo per maggiori di 18 anni.</b> Il gioco è di fantasia, ma tratta di spaccio di droga, criminalità e violenza ed è pensato solo per adulti.",
+  vh: "Sequenze video <em>in arrivo</em>",
+  vp: "Le sequenze della storia sono in produzione e compariranno qui appena pronte.",
+  v1: "Sequenza 1 · in arrivo",
+  v2: "Sequenza 2 · in arrivo",
+  v3: "Sequenza 3 · in arrivo",
+  stand: "Stato dello sviluppo: dicembre 2026",
   privacy: "Privacy", imprint: "Note legali", close: "Chiudi", prev: "Precedente", next: "Successivo"
 }
 };
